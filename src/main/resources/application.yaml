@@ -1,3 +1,13 @@
 spring:
   application:
     name: project
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ReservationDB
+    username: postgres
+    password: jeka2021
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
